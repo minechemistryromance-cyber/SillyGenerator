@@ -50,7 +50,7 @@ document.getElementById("insult-btn").addEventListener("click", function(){
 
 }});
 
-document.getElementById("minions-btn").addEventListener("click", function(){
+document.getElementById("minion-btn").addEventListener("click", function(){
     bananaRain();
     setTimeout(function(){
     window.location.href = "https://youtu.be/wCkerYMffMo?si=twhcpZK1By7rTiK8";
